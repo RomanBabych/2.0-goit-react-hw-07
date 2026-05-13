@@ -1,0 +1,10 @@
+.container {
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 10px;
+  background-color: lightgrey;
+}
+
+.loader {
+  margin: 0 auto;
+}

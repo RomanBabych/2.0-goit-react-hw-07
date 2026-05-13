@@ -1,0 +1,38 @@
+.contactWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contentInfo {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  color: #fff;
+}
+
+.contentInfo svg {
+  color: orange;
+}
+
+.deleteBtn {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 5px;
+  color: #fff;
+  background-color: red;
+  border: 1px solid orange;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform ease-in-out 0.3s;
+  outline: none;
+}
+
+.deleteBtn:hover {
+  transform: scale(1.05);
+}
+
+.deleteBtn:focus {
+  border: 1px solid orange;
+}

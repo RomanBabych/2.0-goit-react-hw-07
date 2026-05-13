@@ -1,0 +1,22 @@
+.form {
+  margin-top: 15px;
+  width: 250px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+}
+
+.form input {
+  padding: 5px;
+  outline: none;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  box-shadow: 0px 2px 4px 0px #000000;
+}
+
+.form input:focus {
+  border-color: orange;
+  border-radius: 4px;
+}
